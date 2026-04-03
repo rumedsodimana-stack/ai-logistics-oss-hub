@@ -28,23 +28,27 @@ cat manifest/repos.yaml
 ./scripts/shallow-clone-tier.sh shipping
 ```
 
-## Publish under Geetha’s GitHub account
+## Publish as its own GitHub repository
 
-This workspace **cannot** authenticate as Geetha. On her machine (or after `gh auth login` as her user):
+This hub is meant to live in a **standalone repo** (not inside your product app repo). Typical flow:
 
-1. Create an empty repo on GitHub, e.g. `geetha/ai-logistics-oss-hub` (replace with her real username or org).
+**Option A — GitHub CLI** (from this directory, after `gh auth login`):
+
+```bash
+gh repo create ai-logistics-oss-hub --public --source=. --remote=origin --push
+```
+
+Use `--private` instead of `--public` if you prefer.
+
+**Option B — Manual**
+
+1. Create an empty repo on GitHub (any user or org).
 2. From this directory:
 
 ```bash
-git init
-git add .
-git commit -m "Initial OSS hub: manifest, docs, submodule glue scripts"
-git branch -M main
-git remote add origin https://github.com/GEETHA_USER_OR_ORG/ai-logistics-oss-hub.git
+git remote add origin https://github.com/OWNER/ai-logistics-oss-hub.git
 git push -u origin main
 ```
-
-If you intend to use **rumedsodimana-stack** instead, use that account’s URL the same way.
 
 ## Layout
 
