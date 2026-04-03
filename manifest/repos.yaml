@@ -1,0 +1,257 @@
+# Catalog of GitHub repositories discovered during AI Logistics OS research.
+# slug = safe directory name for submodules (owner-repo lowercase)
+# Review license and maintenance before production use.
+
+repositories:
+  - slug: karrioapi-karrio
+    category: shipping
+    upstream: https://github.com/karrioapi/karrio.git
+  - slug: ezeespace-purplship
+    category: shipping
+    upstream: https://github.com/EzeeSpace/purplship.git
+  - slug: shipengine-shipengine-js
+    category: shipping
+    note: Commercial ShipEngine SDK
+    upstream: https://github.com/ShipEngine/shipengine-js.git
+  - slug: eagle1-sys-whereis-api-v0
+    category: tracking
+    upstream: https://github.com/eagle1-sys/whereis-api-v0.git
+  - slug: next-tms-freight_kit
+    category: shipping
+    upstream: https://github.com/next-tms/freight_kit.git
+  - slug: fleetbase-fleetbase
+    category: tms_reference
+    upstream: https://github.com/fleetbase/fleetbase.git
+  - slug: loadpartner-tms
+    category: tms_reference
+    upstream: https://github.com/loadpartner/tms.git
+  - slug: project-osrm-osrm-backend
+    category: routing
+    upstream: https://github.com/Project-OSRM/osrm-backend.git
+  - slug: valhalla-valhalla
+    category: routing
+    upstream: https://github.com/valhalla/valhalla.git
+  - slug: graphhopper-graphhopper
+    category: routing
+    upstream: https://github.com/graphhopper/graphhopper.git
+  - slug: giscience-openrouteservice
+    category: routing
+    upstream: https://github.com/GIScience/openrouteservice.git
+  - slug: opentripplanner-opentripplanner
+    category: routing
+    upstream: https://github.com/opentripplanner/OpenTripPlanner.git
+  - slug: google-or-tools
+    category: optimization
+    upstream: https://github.com/google/or-tools.git
+  - slug: vroom-project-vroom
+    category: optimization
+    upstream: https://github.com/VROOM-Project/vroom.git
+  - slug: pyvrp-pyvrp
+    category: optimization
+    upstream: https://github.com/PyVRP/PyVRP.git
+  - slug: hajk1-shipping-line-api
+    category: maritime_reference
+    upstream: https://github.com/hajk1/shipping-line-api.git
+  - slug: datasets-un-locode
+    category: master_data
+    upstream: https://github.com/datasets/un-locode.git
+  - slug: geoapify-un-locode
+    category: master_data
+    upstream: https://github.com/geoapify/un-locode.git
+  - slug: arthurdejong-python-stdnum
+    category: validation
+    upstream: https://github.com/arthurdejong/python-stdnum.git
+  - slug: opentripmodel-otm5-change-requests
+    category: interchange
+    note: Spec change tracker; see also developer.opentripmodel.org
+    upstream: https://github.com/opentripmodel/otm5-change-requests.git
+  - slug: ibm-refarch-kc
+    category: reference_architecture
+    upstream: https://github.com/ibm-cloud-architecture/refarch-kc.git
+  - slug: freightapis-ssc
+    category: scheduling_standards
+    upstream: https://github.com/freightapis/ssc.git
+  - slug: openwms-org-openwms
+    category: wms
+    upstream: https://github.com/openwms/org.openwms.git
+  - slug: openboxes-openboxes
+    category: wms
+    upstream: https://github.com/openboxes/openboxes.git
+  - slug: opentcs-opentcs
+    category: wms
+    upstream: https://github.com/openTCS/opentcs.git
+  - slug: traccar-traccar
+    category: telematics
+    upstream: https://github.com/traccar/traccar.git
+  - slug: openremote-fleet-management
+    category: telematics
+    upstream: https://github.com/openremote/fleet-management.git
+  - slug: tidwall-tile38
+    category: geofence
+    upstream: https://github.com/tidwall/tile38.git
+  - slug: formerlab-shadow-fleet-tracker-light
+    category: ais
+    upstream: https://github.com/FormerLab/shadow-fleet-tracker-light.git
+  - slug: reyemb-oss-aisexplorer
+    category: ais
+    upstream: https://github.com/reyemb/oss-aisexplorer.git
+  - slug: vessel-api-vesselapi-python
+    category: ais
+    upstream: https://github.com/vessel-api/vesselapi-python.git
+  - slug: tesseract-ocr-tesseract
+    category: ocr
+    upstream: https://github.com/tesseract-ocr/tesseract.git
+  - slug: paddlepaddle-paddleocr
+    category: ocr
+    upstream: https://github.com/PaddlePaddle/PaddleOCR.git
+  - slug: mindee-doctr
+    category: ocr
+    upstream: https://github.com/mindee/doctr.git
+  - slug: invoice-x-invoice2data
+    category: ocr
+    upstream: https://github.com/invoice-x/invoice2data.git
+  - slug: deepset-ai-haystack
+    category: rag
+    upstream: https://github.com/deepset-ai/haystack.git
+  - slug: run-llama-llama_index
+    category: rag
+    upstream: https://github.com/run-llama/llama_index.git
+  - slug: azure-ai-document-processing-pipeline
+    category: rag
+    upstream: https://github.com/Azure/ai-document-processing-pipeline.git
+  - slug: xlate-staedi
+    category: edi
+    upstream: https://github.com/xlate/staedi.git
+  - slug: walmartlabs-gozer
+    category: edi
+    upstream: https://github.com/walmartlabs/gozer.git
+  - slug: moov-io-x12
+    category: edi
+    upstream: https://github.com/moov-io/x12.git
+  - slug: nerdocs-pydifact
+    category: edi
+    upstream: https://github.com/nerdocs/pydifact.git
+  - slug: apimeister-x12-types
+    category: edi
+    upstream: https://github.com/apimeister/x12-types.git
+  - slug: apimeister-edi-cli
+    category: edi
+    upstream: https://github.com/apimeister/edi-cli.git
+  - slug: smooks-smooks
+    category: edi
+    upstream: https://github.com/smooks/smooks.git
+  - slug: parcellab-archive-edi-iftmin
+    category: edi
+    note: Archived
+    upstream: https://github.com/parcelLab-archive/edi-iftmin.git
+  - slug: apache-camel
+    category: integration
+    upstream: https://github.com/apache/camel.git
+  - slug: apache-camel-karavan
+    category: integration
+    upstream: https://github.com/apache/camel-karavan.git
+  - slug: airbytehq-airbyte
+    category: integration
+    upstream: https://github.com/airbytehq/airbyte.git
+  - slug: moov-io-watchman
+    category: compliance
+    upstream: https://github.com/moov-io/watchman.git
+  - slug: opensanctions-yente
+    category: compliance
+    upstream: https://github.com/opensanctions/yente.git
+  - slug: abgarsim-sieve-aml
+    category: compliance
+    upstream: https://github.com/AbgarSim/sieve-aml.git
+  - slug: uktrade-matchbox
+    category: matching
+    upstream: https://github.com/uktrade/matchbox.git
+  - slug: opensignlabs-opensign
+    category: esign
+    upstream: https://github.com/OpenSignLabs/OpenSign.git
+  - slug: apache-kafka
+    category: streaming
+    upstream: https://github.com/apache/kafka.git
+  - slug: apache-pulsar
+    category: streaming
+    upstream: https://github.com/apache/pulsar.git
+  - slug: debezium-debezium
+    category: streaming
+    upstream: https://github.com/debezium/debezium.git
+  - slug: lovoo-goka
+    category: streaming
+    upstream: https://github.com/lovoo/goka.git
+  - slug: ag2ai-faststream
+    category: streaming
+    upstream: https://github.com/ag2ai/faststream.git
+  - slug: temporalio-temporal
+    category: workflow
+    upstream: https://github.com/temporalio/temporal.git
+  - slug: temporalio-sdk-python
+    category: workflow
+    upstream: https://github.com/temporalio/sdk-python.git
+  - slug: temporal-community-temporal-ai-agent
+    category: agents
+    upstream: https://github.com/temporal-community/temporal-ai-agent.git
+  - slug: camunda-camunda
+    category: workflow
+    upstream: https://github.com/camunda/camunda.git
+  - slug: n8n-io-n8n
+    category: workflow
+    upstream: https://github.com/n8n-io/n8n.git
+  - slug: apache-airflow
+    category: data_orchestration
+    upstream: https://github.com/apache/airflow.git
+  - slug: dagster-io-dagster
+    category: data_orchestration
+    upstream: https://github.com/dagster-io/dagster.git
+  - slug: prefecthq-prefect
+    category: data_orchestration
+    upstream: https://github.com/PrefectHQ/prefect.git
+  - slug: langchain-ai-langgraph
+    category: agents
+    upstream: https://github.com/langchain-ai/langgraph.git
+  - slug: modelcontextprotocol-typescript-sdk
+    category: agents
+    upstream: https://github.com/modelcontextprotocol/typescript-sdk.git
+  - slug: modelcontextprotocol-servers
+    category: agents
+    upstream: https://github.com/modelcontextprotocol/servers.git
+  - slug: cargofy-atlas
+    category: agents
+    upstream: https://github.com/cargofy/ATLAS.git
+  - slug: fairvisor-edge
+    category: agents
+    upstream: https://github.com/fairvisor/edge.git
+  - slug: openprocurement-openprocurement-api
+    category: procurement_patterns
+    upstream: https://github.com/openprocurement/openprocurement.api.git
+  - slug: philiprehberger-rb-rule-engine
+    category: rules
+    upstream: https://github.com/philiprehberger/rb-rule-engine.git
+  - slug: meteroid-oss-meteroid
+    category: billing
+    upstream: https://github.com/meteroid-oss/meteroid.git
+  - slug: flexprice-flexprice
+    category: billing
+    upstream: https://github.com/flexprice/flexprice.git
+  - slug: minhajme-freightforward
+    category: doc_gen
+    note: Check license (may be GPL)
+    upstream: https://github.com/minhajme/freightforward.git
+  - slug: mrinalikarthik-logistics-delay-prediction
+    category: ml_research
+    upstream: https://github.com/MrinaliKarthik/logistics-delay-prediction.git
+  - slug: colbyrobinson-supply-chain-shipment-delay-prediction
+    category: ml_research
+    upstream: https://github.com/ColbyRobinson/Supply-Chain-Shipment-Delay-Prediction.git
+  - slug: open-telemetry-opentelemetry
+    category: observability
+    upstream: https://github.com/open-telemetry/opentelemetry.git
+  - slug: koksalmehmet-locus
+    category: mobile
+    upstream: https://github.com/koksalmehmet/locus.git
+
+tier_hints:
+  minimal_core: [karrioapi-karrio, temporalio-temporal, apache-kafka, traccar-traccar, moov-io-x12, nerdocs-pydifact]
+  routing_full: [project-osrm-osrm-backend, valhalla-valhalla, google-or-tools, vroom-project-vroom]
+  ai_docs: [mindee-doctr, deepset-ai-haystack, langchain-ai-langgraph]
